@@ -1,5 +1,0 @@
-Hello Java programmer!!!!!
-Good evening
-take input from user
-add the values
-good morning
