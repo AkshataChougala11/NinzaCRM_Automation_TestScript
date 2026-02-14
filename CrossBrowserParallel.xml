@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+<parameter name="browser" value="chrome"></parameter>
+  <test thread-count="2" parallel="tests" name="Test1">
+    <classes>
+      <class name="com.Ninza.CRM.AllModuleTest.CreateCampaignCasesTest"/>
+      <class name="com.Ninza.CRM.AllProductTestTest.CreateProductwithMandatoryField"/>
+    </classes>
+  </test> 
+  
+  <test thread-count="2" parallel="tests" name="Test2">
+  <parameter name="browser" value="Firefox"></parameter>
+    <classes>
+     <class name="com.Ninza.CRM.AllModuleTest.CreateCampaignCasesTest"/>
+      <class name="com.Ninza.CRM.AllProductTestTest.CreateProductwithMandatoryField"/>
+    </classes>
+  </test><!-- Test -->
+</suite> <!-- Suite -->
